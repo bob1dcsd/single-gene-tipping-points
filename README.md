@@ -3,13 +3,6 @@ Code for single-gene detection of differentiation tipping points with dynamic ei
 
 
 
-## Upstream analysis notebook (Python / Jupyter)
-
-This notebook reproduces the Wishbone pseudotime ordering, t-SNE visualization, differential expression analysis and DC2-based gene selection (Fig. 3–6):
-
-- GitHub: `1_wishbone_trajectory_and_gene_selection.ipynb`
-- nbviewer preview:
-  https://nbviewer.org/github/bob1dcsd/single-gene-tipping-points/blob/main/1_wishbone_trajectory_and_gene_selection.ipynb
 
 
 
@@ -55,3 +48,39 @@ The key idea is that `|DEV|` computed from a univariate gene-expression trajecto
 ├── data/
 │   └── README.md
 └── results/
+
+## Upstream analysis notebook (Python / Jupyter)
+
+This notebook reproduces the Wishbone pseudotime ordering, t-SNE visualization, differential expression analysis and DC2-based gene selection (Fig. 3–6):
+
+- GitHub: `1_wishbone_trajectory_and_gene_selection.ipynb`
+- nbviewer preview:
+  https://nbviewer.org/github/bob1dcsd/single-gene-tipping-points/blob/main/1_wishbone_trajectory_and_gene_selection.ipynb
+
+### Python environment
+
+```bash
+pip install -r requirements.txt
+
+### Wishbone dependency
+
+**Wishbone is not included in this repository.** It is used as an external tool and is licensed under **GNU GPL-2.0**.
+
+Please install Wishbone separately from its official repository:
+
+- [https://github.com/dpeerlab/wishbone](https://github.com/dpeerlab/wishbone)
+
+If you use Wishbone trajectory results, please also cite the original Wishbone paper:
+
+```bibtex
+@article{setty2016wishbone,
+  title   = {Wishbone identifies bifurcating developmental trajectories from single-cell data},
+  author  = {Setty, Manu and Tadmor, Michelle D and Reich-Zeliger, Shlomit and Angel, Omer and Salame, Tomer Meir and Kathail, Pooja and Choi, Kristy and Bendall, Sean and Friedman, Nir and Pe'er, Dana},
+  journal = {Nature Biotechnology},
+  volume  = {34},
+  number  = {6},
+  pages   = {637--645},
+  year    = {2016},
+  doi     = {10.1038/nbt.3569}
+}
+
