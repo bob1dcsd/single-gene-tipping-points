@@ -1,12 +1,3 @@
-# single-gene-tipping-points
-Code for single-gene detection of differentiation tipping points with dynamic eigenvalue.
-
-
-
-
-
-
-
 # Single-gene detection of differentiation tipping points with dynamic eigenvalue
 
 Code repository for the paper:
@@ -48,6 +39,8 @@ The key idea is that `|DEV|` computed from a univariate gene-expression trajecto
 ├── data/
 │   └── README.md
 └── results/
+
+---
 
 ## Upstream analysis notebook (Python / Jupyter)
 
