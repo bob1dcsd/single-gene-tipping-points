@@ -141,7 +141,7 @@ Rscript scripts/02_dev_calculation.R
 ## Data availability
 
 - Mouse haematopoietic progenitor scRNA-seq example data: available from the Wishbone repository.
-- Mouse myeloid single-cell RNA-seq data: GEO accession **GSE72857**.
+- Mouse single-cell RNA-seq data: the raw data are available from GEO GEO accession **GSE72857**.
 - Other datasets: please refer to the paper and the corresponding public repositories.
 
 ---
