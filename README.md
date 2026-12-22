@@ -20,7 +20,7 @@ The workflow combines:
 2. **Downstream tipping-point detection (R)**  
    Multi-stage dropout denoising (Hampel filtering + moving-average smoothing), Takens delay embedding, S-map local Jacobian approximation, and `|DEV|` quantification.
 
-The key idea is that `|DEV|` computed from a univariate gene-expression trajectory approaches unity as the cell population approaches a fate bifurcation, providing a network-free early-warning indicator of critical transitions in scRNA-seq data.
+The core idea of this data-driven framework is to construct univariate gene-expression trajectories via pseudotime ordering and compute the dynamic eigenvalue magnitude `|DEV|` from them; as the cell population approaches a fate bifurcation, `|DEV|` approaches unity, offering a network-free early-warning indicator of critical transitions in scRNA-seq data.
 
 ---
 
