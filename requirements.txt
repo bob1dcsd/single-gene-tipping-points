@@ -1,0 +1,11 @@
+# Core Python dependencies for upstream analysis
+# Python requirements
+matplotlib==3.7.5
+numpy==1.22.4
+pandas==1.5.3
+scipy==1.7.3
+seaborn==0.11.2
+statsmodels==0.12.2
+
+# External trajectory tool used in this project (GPL-2.0)
+wishbone_dev==0.5.2
