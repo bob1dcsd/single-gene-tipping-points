@@ -1,0 +1,52 @@
+### R environment
+
+The downstream R analysis was performed with:
+
+- **R version**: 4.4.2 (2024-10-31 ucrt), x86_64-w64-mingw32/x64 (Windows 11 x64)
+- **Key R packages and versions**:
+  - `rEDM` 1.15.4
+  - `ggplot2` 4.0.2
+  - `dplyr` 1.2.0
+  - `tidyr` 1.3.2
+  - `pracma` 2.4.6
+  - `data.table` 1.18.2.1
+  - `readr` 2.2.0
+  - `readxl` 1.4.5
+  - `RColorBrewer` 1.1-3
+  - `scales` 1.4.0
+  - `tibble` 3.3.1
+
+Installation example:
+
+```r
+install.packages(c(
+  "rEDM",
+  "ggplot2",
+  "dplyr",
+  "tidyr",
+  "pracma",
+  "data.table",
+  "readr",
+  "readxl",
+  "RColorBrewer",
+  "scales",
+  "tibble"
+))
+```
+
+Please check `library()` / `require()` calls at the top of each script for any additional packages.
+
+Run scripts from the `scripts/` directory, for example:
+
+```bash
+Rscript fig2_a.R
+Rscript fig2_b.R
+Rscript fig2_c.R
+Rscript fig7_a.R
+Rscript fig7_b.R
+Rscript fig8_a_1.R
+Rscript fig9.R
+Rscript fig10_11_generate_data.R
+Rscript fig10.R
+Rscript fig11.R
+```
